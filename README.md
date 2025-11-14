@@ -59,6 +59,7 @@ my_ml_project/
 
 ```bash
 pip install -r requirements.txt
+```
 
 ---
 
