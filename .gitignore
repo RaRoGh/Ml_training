@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data
+data/
+*.csv
+*.xlsx
+
+# Models
+models/
+*.pkl
+*.pt
+*.h5
+
+# Logs
+*.log
+logs/
+
+# System
+.DS_Store
